@@ -56,7 +56,7 @@ The pendulum consists of point masses $m_1,m_2$ on massless, rigid arms of lengt
 
 Writing $\Delta=\theta_1-\theta_2$ and $\omega_i=\dot\theta_i$, the angular accelerations satisfy
 
-$$
+```math
 \begin{bmatrix}
 (m_1+m_2)L_1 & m_2L_2\cos\Delta \\
 L_1\cos\Delta & L_2
@@ -67,7 +67,7 @@ L_1\cos\Delta & L_2
 -(m_1+m_2)g\sin\theta_1-m_2L_2\omega_2^2\sin\Delta \\
 L_1\omega_1^2\sin\Delta-g\sin\theta_2
 \end{bmatrix}.
-$$
+```
 
 Gravitational potential is zero at the downward equilibrium. With $A=g(m_1+m_2)L_1$ and $B=gm_2L_2$,
 
