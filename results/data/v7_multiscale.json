@@ -1,0 +1,156 @@
+{
+  "grid": [
+    121,
+    121
+  ],
+  "domain_rad": [
+    -3.141592653589793,
+    3.141592653589793,
+    -3.141592653589793,
+    3.141592653589793
+  ],
+  "duration_s": 10.0,
+  "step_s": 0.002,
+  "threads": 8,
+  "jump_seconds": 0.5,
+  "compilation_s": 2.0762284000011277,
+  "elapsed_s": 43.77779069999815,
+  "method": "RK4",
+  "outcome_order": [
+    "forbidden",
+    "unobserved",
+    "detected"
+  ],
+  "panels": [
+    {
+      "magnification": 1,
+      "bounds_rad": [
+        -3.141592653589793,
+        3.141592653589793,
+        -3.141592653589793,
+        3.141592653589793
+      ],
+      "selection": "full domain",
+      "sweep_seconds": 0.730572000000393,
+      "counts": [
+        4405,
+        1700,
+        8536
+      ],
+      "prefix": "v7_multiscale_1x",
+      "max_energy_drift_j": 5.429901804632209e-06
+    },
+    {
+      "magnification": 10,
+      "bounds_rad": [
+        -1.7802358370342162,
+        -1.1519173063162575,
+        -3.0892327760299634,
+        -2.4609142453120048
+      ],
+      "selection": "neighbor contrast",
+      "sweep_seconds": 1.372407100003329,
+      "counts": [
+        0,
+        932,
+        13709
+      ],
+      "prefix": "v7_multiscale_10x",
+      "max_energy_drift_j": 1.8959611409741228e-06
+    },
+    {
+      "magnification": 100,
+      "bounds_rad": [
+        -1.481784534943186,
+        -1.41895268187139,
+        -2.78554548618295,
+        -2.7227136331111543
+      ],
+      "selection": "neighbor contrast",
+      "sweep_seconds": 2.492282500003057,
+      "counts": [
+        0,
+        4365,
+        10276
+      ],
+      "prefix": "v7_multiscale_100x",
+      "max_energy_drift_j": 1.2582936363969566e-06,
+      "convergence": {
+        "coarse_to_half": {
+          "cells": 14641,
+          "outcome_changes": 0,
+          "shared_flips": 10276,
+          "p95_error_s": 5.181845219359715e-06,
+          "max_error_s": 0.0005720014235706117
+        },
+        "half_to_quarter": {
+          "cells": 14641,
+          "outcome_changes": 0,
+          "shared_flips": 10276,
+          "p95_error_s": 2.8671885932141095e-07,
+          "max_error_s": 3.1481890880868946e-05
+        },
+        "half_seconds": 4.815089600000647,
+        "quarter_seconds": 10.694017599998915,
+        "edges": {
+          "outcome": {
+            "base": 3211,
+            "persistent": 3211
+          },
+          "timing": {
+            "base": 1424,
+            "persistent": 1424
+          }
+        },
+        "uncertain_cells": 0
+      }
+    },
+    {
+      "magnification": 1000,
+      "bounds_rad": [
+        -1.436231441466134,
+        -1.4299482561589543,
+        -2.7776915045489754,
+        -2.771408319241796
+      ],
+      "selection": "neighbor contrast",
+      "sweep_seconds": 2.6151314999951865,
+      "counts": [
+        0,
+        4860,
+        9781
+      ],
+      "prefix": "v7_multiscale_1000x",
+      "max_energy_drift_j": 1.2040609789210066e-06,
+      "convergence": {
+        "coarse_to_half": {
+          "cells": 14641,
+          "outcome_changes": 0,
+          "shared_flips": 9781,
+          "p95_error_s": 1.993182988435649e-05,
+          "max_error_s": 0.0010512982030626006
+        },
+        "half_to_quarter": {
+          "cells": 14641,
+          "outcome_changes": 0,
+          "shared_flips": 9781,
+          "p95_error_s": 1.0928168787671666e-06,
+          "max_error_s": 5.6982269569516575e-05
+        },
+        "half_seconds": 5.218145300001197,
+        "quarter_seconds": 10.579908699997759,
+        "edges": {
+          "outcome": {
+            "base": 1861,
+            "persistent": 1861
+          },
+          "timing": {
+            "base": 386,
+            "persistent": 386
+          }
+        },
+        "uncertain_cells": 0
+      }
+    }
+  ]
+}

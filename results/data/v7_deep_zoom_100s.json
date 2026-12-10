@@ -1,0 +1,156 @@
+{
+  "grid": [
+    121,
+    121
+  ],
+  "domain_rad": [
+    -3.141592653589793,
+    3.141592653589793,
+    -3.141592653589793,
+    3.141592653589793
+  ],
+  "duration_s": 100.0,
+  "step_s": 0.002,
+  "threads": 8,
+  "jump_seconds": 0.5,
+  "compilation_s": 6.305704999998852,
+  "elapsed_s": 149.1858951000031,
+  "method": "RK4",
+  "outcome_order": [
+    "forbidden",
+    "unobserved",
+    "detected"
+  ],
+  "panels": [
+    {
+      "magnification": 1000.0,
+      "bounds_rad": [
+        -1.4370693653625999,
+        -1.4307861800554202,
+        -2.7761730680997396,
+        -2.7698898827925604
+      ],
+      "selection": "manual",
+      "sweep_seconds": 7.182435299997451,
+      "counts": [
+        0,
+        1,
+        14640
+      ],
+      "prefix": "v7_deep_zoom_100s_1000x",
+      "max_energy_drift_j": 1.2025453486330662e-06
+    },
+    {
+      "magnification": 10000.0,
+      "bounds_rad": [
+        -1.434241931974369,
+        -1.433613613443651,
+        -2.773345634711509,
+        -2.772717316180791
+      ],
+      "selection": "manual",
+      "sweep_seconds": 7.027771799999755,
+      "counts": [
+        0,
+        0,
+        14641
+      ],
+      "prefix": "v7_deep_zoom_100s_10000x",
+      "max_energy_drift_j": 1.2020613766594579e-06
+    },
+    {
+      "magnification": 100000.0,
+      "bounds_rad": [
+        -1.433959188635546,
+        -1.433896356782474,
+        -2.773062891372686,
+        -2.7730000595196143
+      ],
+      "selection": "manual",
+      "sweep_seconds": 5.986120300003677,
+      "counts": [
+        0,
+        0,
+        14641
+      ],
+      "prefix": "v7_deep_zoom_100s_100000x",
+      "max_energy_drift_j": 1.201781614668107e-06,
+      "convergence": {
+        "coarse_to_half": {
+          "cells": 14641,
+          "outcome_changes": 0,
+          "shared_flips": 14641,
+          "p95_error_s": 0.032820441770947895,
+          "max_error_s": 21.617054519388013
+        },
+        "half_to_quarter": {
+          "cells": 14641,
+          "outcome_changes": 0,
+          "shared_flips": 14641,
+          "p95_error_s": 0.0016670437658312665,
+          "max_error_s": 12.296292943954759
+        },
+        "half_seconds": 15.98329090000334,
+        "quarter_seconds": 34.20439559999795,
+        "edges": {
+          "outcome": {
+            "base": 0,
+            "persistent": 0
+          },
+          "timing": {
+            "base": 4838,
+            "persistent": 2658
+          }
+        },
+        "uncertain_cells": 631
+      }
+    },
+    {
+      "magnification": 1000000.0,
+      "bounds_rad": [
+        -1.4339309143016636,
+        -1.4339246311163565,
+        -2.7730346170388036,
+        -2.7730283338534965
+      ],
+      "selection": "manual",
+      "sweep_seconds": 8.861147700001311,
+      "counts": [
+        0,
+        0,
+        14641
+      ],
+      "prefix": "v7_deep_zoom_100s_1000000x",
+      "max_energy_drift_j": 1.2017428190347346e-06,
+      "convergence": {
+        "coarse_to_half": {
+          "cells": 14641,
+          "outcome_changes": 0,
+          "shared_flips": 14641,
+          "p95_error_s": 0.1697477291797984,
+          "max_error_s": 21.27057785336871
+        },
+        "half_to_quarter": {
+          "cells": 14641,
+          "outcome_changes": 0,
+          "shared_flips": 14641,
+          "p95_error_s": 0.0064442334535410595,
+          "max_error_s": 19.28130837882025
+        },
+        "half_seconds": 19.086016600005678,
+        "quarter_seconds": 34.657606900000246,
+        "edges": {
+          "outcome": {
+            "base": 0,
+            "persistent": 0
+          },
+          "timing": {
+            "base": 3274,
+            "persistent": 532
+          }
+        },
+        "uncertain_cells": 1042
+      }
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "v8_full_100s": {
+    "active": 8929,
+    "inactive": 6977,
+    "active_median": 1.1030379670596349,
+    "inactive_median": 1.2270154560146251,
+    "spearman_energy": 0.8297269484126465,
+    "energy_quartiles": [
+      {
+        "energy_range_j": [
+          19.62009701467171,
+          28.382864614806934
+        ],
+        "active": 3049,
+        "inactive": 927,
+        "active_median": 0.5325853496401882,
+        "inactive_median": 0.6246579840724404
+      },
+      {
+        "energy_range_j": [
+          28.382864614806934,
+          37.82553373072314
+        ],
+        "active": 1878,
+        "inactive": 2098,
+        "active_median": 1.0509641626542146,
+        "inactive_median": 1.08535401115732
+      },
+      {
+        "energy_range_j": [
+          37.82553373072314,
+          46.08978570761619
+        ],
+        "active": 2287,
+        "inactive": 1690,
+        "active_median": 1.3189528325219622,
+        "inactive_median": 1.3436150168220937
+      },
+      {
+        "energy_range_j": [
+          46.08978570761619,
+          58.86
+        ],
+        "active": 1715,
+        "inactive": 2262,
+        "active_median": 1.3836501787033042,
+        "inactive_median": 1.373499067523494
+      }
+    ]
+  },
+  "v8_zoom_100s": {
+    "active": 13968,
+    "inactive": 673,
+    "active_median": 0.5756367861554774,
+    "inactive_median": 0.5792264086655042,
+    "spearman_energy": 0.2693442145532244,
+    "energy_quartiles": [
+      {
+        "energy_range_j": [
+          24.29922655163278,
+          24.358217550842454
+        ],
+        "active": 3649,
+        "inactive": 11,
+        "active_median": 0.547786732720959,
+        "inactive_median": 0.5295037069273442
+      },
+      {
+        "energy_range_j": [
+          24.358217550842454,
+          24.387382422677184
+        ],
+        "active": 3261,
+        "inactive": 399,
+        "active_median": 0.5558800851874655,
+        "inactive_median": 0.5706692369936739
+      },
+      {
+        "energy_range_j": [
+          24.387382422677184,
+          24.416561440009666
+        ],
+        "active": 3660,
+        "inactive": 0,
+        "active_median": 0.5895418421122754,
+        "inactive_median": null
+      },
+      {
+        "energy_range_j": [
+          24.416561440009666,
+          24.475587961609243
+        ],
+        "active": 3398,
+        "inactive": 263,
+        "active_median": 0.6124295860845896,
+        "inactive_median": 0.5898007487682355
+      }
+    ]
+  }
+}
